@@ -288,20 +288,20 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="grid grid-cols-2 gap-6 mt-10">
+              <div className="grid md:grid-cols-2 gap-4 md:gap-6 mt-10">
                 {[
                   { icon: Award, title: "Denso Authorized", desc: "Workshop resmi Denso" },
                   { icon: Clock, title: "Buka 7 Hari", desc: "Libur tetap buka" },
                   { icon: Users, title: "Teknisi Ahli", desc: "Bersertifikat & berpengalaman" },
                   { icon: Shield, title: "Bergaransi", desc: "Semua pekerjaan bergaransi" }
                 ].map((item, index) => (
-                  <div key={index} className="flex items-start gap-4 p-5 bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow">
-                    <div className="w-14 h-14 bg-gradient-to-br from-primary to-primary-light rounded-xl flex items-center justify-center flex-shrink-0 shadow-md">
-                      <item.icon className="w-7 h-7 text-white" />
+                  <div key={index} className="flex items-start gap-3 sm:gap-4 p-4 md:p-5 bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-primary to-primary-light rounded-xl flex items-center justify-center flex-shrink-0 shadow-md">
+                      <item.icon className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
                     </div>
-                    <div>
-                      <div className="font-bold text-text-primary text-lg">{item.title}</div>
-                      <div className="text-sm text-text-secondary">{item.desc}</div>
+                    <div className="flex-1 min-w-0">
+                      <div className="font-bold text-text-primary text-base sm:text-lg break-words">{item.title}</div>
+                      <div className="text-xs sm:text-sm text-text-secondary break-words">{item.desc}</div>
                     </div>
                   </div>
                 ))}
